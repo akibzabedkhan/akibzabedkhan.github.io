@@ -1,3 +1,7 @@
-<h1 align="center">title: Md Akib Zabed Khan</h1>
-<h3 align="center">description: "Assistant Professor, Christopher Newport University<br>[Google Scholar profile](https://scholar.google.com/citations?user=wCqMfLEAAAAJ&hl=en)"</h3>
-theme: jekyll-theme-minimal
+title: "Akib Khan"
+description: "Assistant Professor of Computer Science"
+url: "https://akibzabedkhan.github.io"
+baseurl: ""
+
+markdown: kramdown
+theme: minima
