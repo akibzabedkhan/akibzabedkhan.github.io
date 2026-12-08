@@ -1,7 +1,10 @@
+
 title: "Akib Khan"
 description: "Assistant Professor of Computer Science"
 url: "https://akibzabedkhan.github.io"
 baseurl: ""
 
 markdown: kramdown
-theme: minima
+theme: jekyll-theme-minimal
+
+show_downloads: false
