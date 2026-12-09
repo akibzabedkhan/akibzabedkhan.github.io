@@ -32,6 +32,19 @@ body {
   font-weight: bold;
 }
 
+.github-link {
+  display: inline-block;
+  margin-top: 18px;
+  color: #777;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.github-link:hover {
+  color: #333;
+  text-decoration: underline;
+}
+
 .content {
   max-width: 900px;
   width: 90%;
